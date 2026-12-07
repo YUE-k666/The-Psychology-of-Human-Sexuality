@@ -1,0 +1,19 @@
+\usepackage{framed,float,url,caption,etoolbox}
+\def\UrlBreaks{\do\/\do-\do.\do=\do?\do\&\do\_\do\%\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9}
+\definecolor{bookred}{HTML}{A52A49}
+\definecolor{bookblue}{HTML}{14468C}
+\definecolor{boxbg}{HTML}{EEF2F9}
+\newenvironment{bookbox}{\def\FrameCommand{\fboxsep=9pt\colorbox{boxbg}}\MakeFramed{\advance\hsize-\width\FrameRestore}\small}{\endMakeFramed}
+\newenvironment{bookrefs}{\par\footnotesize\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\raggedright\sloppy}{\par}
+\ctexset{chapter={format=\Large\bfseries\color{bookred}\raggedright,beforeskip=10pt,afterskip=20pt},
+ section={format=\large\bfseries\color{bookred}\raggedright},
+ subsection={format=\normalsize\bfseries\color{bookblue}\raggedright},
+ subsubsection={format=\normalsize\bfseries\itshape\color{bookblue}\raggedright}}
+\captionsetup{font={small},labelformat=empty,justification=justified,singlelinecheck=true}
+\floatplacement{figure}{htbp}
+\renewcommand{\topfraction}{.9}\renewcommand{\bottomfraction}{.8}\renewcommand{\textfraction}{.07}\renewcommand{\floatpagefraction}{.75}
+\AtBeginEnvironment{longtable}{\small}
+\renewcommand{\arraystretch}{1.25}
+\setkeys{Gin}{height=0.42\textheight,keepaspectratio}
+\emergencystretch=3em
+\setcounter{tocdepth}{1}
